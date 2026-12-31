@@ -1,7 +1,7 @@
 # Interview Task: Fine-Tune & Serve Small Language Model
 
 ## Overview
-This end-to-end pipeline collects domain-specific data for **electric vehicle charging stations**, fine-tunes a small language model (Llama-3-7B) using QLoRA, evaluates it against a baseline with comprehensive metrics, and deploys it for production use. The pipeline is designed for question-answering tasks and includes automated data processing, model versioning, performance monitoring, and CI/CD integration.
+This end-to-end pipeline collects domain-specific data for **electric vehicle charging stations**, fine-tunes a small language model (Llama-3-7B) using QLoRA, evaluates it against a baseline with comprehensive metrics, and serves it through a local FastAPI endpoint. This repository is an interview task, not a production deployment. The pipeline is designed for question-answering tasks and includes automated data processing, model versioning, performance monitoring, and CI/CD integration.
 
 ## 🎯 Target Domain
 - **Domain**: Electric Vehicle Charging Stations
